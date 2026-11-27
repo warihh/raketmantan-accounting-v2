@@ -12,8 +12,7 @@ Kata Sandi: admin123
 - **NIM:** 12030123140354
 - **Mata Kuliah:** Pengkodean dan Pemrogaman
 - **Kelas:** E
-- **Dosen Pengampu:** Dr. Totok Dewayanto, S.E., M.Si., Akt.
-Mutiara Tresna Parasetya, S.E., M.Si., Ak.
+- **Dosen Pengampu:** Dr. Totok Dewayanto, S.E., M.Si., Akt. dan Mutiara Tresna Parasetya, S.E., M.Si., Ak.
 
 Disusun untuk memenuhi Tugas Project UTS Pengkodean dan Pemrogaman.
 
